@@ -1,0 +1,6 @@
+{
+  "name": "Urban Style",
+  "description": "A modern, premium fashion e-commerce storefront for Urban Style, featuring full checkout integrations, wishlist, order tracking, cart, and an AI outfit recommendations engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
